@@ -347,6 +347,29 @@ public class BustupSection : ISection
                 Enable = (ctx) => ctx.FemcConfig.Settings.BustupTrue = Models.FemcModConfig.BustupType.AlmondFireflies,
                 IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.BustupTrue == Models.FemcModConfig.BustupType.AlmondFireflies,
             },
+            new ModOption(ctx)
+            {
+                InternalName = "bustup_p5x",
+                Name = "P5X - makomeri",
+                Authors = [Author.Blackwing, Author.makomeri],
+                Enable = (ctx) => ctx.FemcConfig.Settings.BustupTrue = Models.FemcModConfig.BustupType.p5x,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.BustupTrue == Models.FemcModConfig.BustupType.p5x,
+            },
+            new ModOption(ctx)
+            {
+                InternalName = "bustup_Lenard",
+                Authors = [Author.Lenard],
+                Enable = (ctx) => ctx.FemcConfig.Settings.BustupTrue = Models.FemcModConfig.BustupType.Lenard,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.BustupTrue == Models.FemcModConfig.BustupType.Lenard,
+            },
+            new ModOption(ctx)
+            {
+                InternalName = "bustup_oddityyasee",
+                Name = "P5X - OddityYaSee",
+                Authors = [Author.Blackwing, Author.oddityyasee],
+                Enable = (ctx) => ctx.FemcConfig.Settings.BustupTrue = Models.FemcModConfig.BustupType.oddityyasee,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.BustupTrue == Models.FemcModConfig.BustupType.oddityyasee,
+            },
         ];
     }
 }

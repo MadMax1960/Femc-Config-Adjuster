@@ -41,6 +41,22 @@ public class AOATextSection : ISection
 				Enable = (ctx) => ctx.FemcConfig.Settings.AOAText = Models.FemcModConfig.AOATextType.PerfectlyAccomplished,
 				IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.AOAText == Models.FemcModConfig.AOATextType.PerfectlyAccomplished,
 			},
-		];
+            new ModOption(ctx)
+            {
+                InternalName = "aoatext_ThatsAWrap",
+                Name="That's A Wrap!",
+                Authors = [Author.lsartix],
+                Enable = (ctx) => ctx.FemcConfig.Settings.AOAText = Models.FemcModConfig.AOATextType.ThatsAWrap,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.AOAText == Models.FemcModConfig.AOATextType.ThatsAWrap,
+            },
+            new ModOption(ctx)
+            {
+                InternalName = "aoatext_ReachForTheMoon",
+                Name="Reach For The Moon!",
+                Authors = [Author.oddityyasee],
+                Enable = (ctx) => ctx.FemcConfig.Settings.AOAText = Models.FemcModConfig.AOATextType.ReachForTheMoon,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.AOAText == Models.FemcModConfig.AOATextType.ReachForTheMoon,
+            },
+        ];
     }
 }

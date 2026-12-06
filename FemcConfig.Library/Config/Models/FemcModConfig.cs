@@ -17,7 +17,7 @@ public partial class FemcModConfig : ObservableObject
     [ObservableProperty]
     private AOAType _AOATrue = AOAType.esaadrien;
 
-    public enum AOAType { Ely, Chrysanthie, Fernando, Monica, RonaldReagan, esaadrien, mekki, shiosakana, shiosakanaAlt, Nami, AngieDaGorl, StupidAle, cielbell }
+    public enum AOAType { Ely, Chrysanthie, Fernando, Monica, RonaldReagan, esaadrien, mekki, shiosakana, shiosakanaAlt, Nami, AngieDaGorl, StupidAle, cielbell, Lenard }
 
     [Description("The text used when finishing battles with an all-out attack initiated by FEMC.")]
     [Category("2D Options")]
@@ -25,7 +25,7 @@ public partial class FemcModConfig : ObservableObject
     [ObservableProperty]
     private AOATextType _AOAText = AOATextType.SorryBoutThat;
 
-    public enum AOATextType { DontLookBack, SorryBoutThat, PerfectlyAccomplished }
+    public enum AOATextType { DontLookBack, SorryBoutThat, PerfectlyAccomplished, ThatsAWrap, ReachForTheMoon }
 
     [Description("The character portrait used in textboxes.")]
     [Category("2D Options")]
@@ -34,7 +34,7 @@ public partial class FemcModConfig : ObservableObject
     private BustupType _BustupTrue = BustupType.Adrien;
 
     public enum BustupType { Adrien, Neptune, Ely, Esa, Betina, Anniversary, JustBlue, Sav, Doodled, RonaldReagan, ElyAlt, Yuunagi, cielbell, axolotl, ghostedtoast, Strelko, gackt, Jackie, Lisa, BetaFemcByMae, crezzstar, crezzstarAlt, AngieDaGorl, namiweiko, chitu, shiosakana, samythecoolkid, Mixi_xiMi, StupidAle, Kiara, Autumn, p3pYuha, Maru, purpleoctogamer, purpleoctogamerAlt, Anonymousfluffi, woodwhite, Milky,
-        makomeri, jvcl24, Arizno, Clover, Revolvea, Sodasorbet, Kaia, AlmondFireflies
+        makomeri, jvcl24, Arizno, Clover, Revolvea, Sodasorbet, Kaia, AlmondFireflies, p5x, Lenard, oddityyasee
     }
     // oh my god so many
 
@@ -68,8 +68,7 @@ public partial class FemcModConfig : ObservableObject
     [ObservableProperty]
     private LevelUpType _LevelUpTrue = LevelUpType.Adrien;
 
-    public enum LevelUpType { Adrien, Esa, Ely, shiosakana, ElyAlt, AngieDaGorl, samythecoolkid,
-        Arizno
+    public enum LevelUpType { Adrien, Esa, Ely, shiosakana, ElyAlt, AngieDaGorl, samythecoolkid, Arizno, p5x
     }
 
     [Description("The character icon on the right when dungeon crawling or in combat.")]
@@ -86,8 +85,7 @@ public partial class FemcModConfig : ObservableObject
     [ObservableProperty]
     private ShardType _ShardTrue = ShardType.Adrien;
 
-    public enum ShardType { Adrien, Esa, Ely, ElyAlt, Shiosakana, namiweiko, AngieDaGorl, StupidAle, samythecoolkid,
-        Arizno
+    public enum ShardType { Adrien, Esa, Ely, ElyAlt, Shiosakana, namiweiko, AngieDaGorl, StupidAle, samythecoolkid, Arizno, p5x
     }
 
     // --- 3D Options ---

@@ -88,6 +88,13 @@ public class GlassShardSection : ISection
                 Enable = (ctx) => ctx.FemcConfig.Settings.ShardTrue = Models.FemcModConfig.ShardType.Arizno,
                 IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.ShardTrue == Models.FemcModConfig.ShardType.Arizno,
             },
+            new ModOption(ctx)
+            {
+                InternalName = "shard_p5x",
+                Authors = [Author.Blackwing, Author.PatMandDX],
+                Enable = (ctx) => ctx.FemcConfig.Settings.ShardTrue = Models.FemcModConfig.ShardType.p5x,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.ShardTrue == Models.FemcModConfig.ShardType.p5x,
+            },
         ];
     }
 }
