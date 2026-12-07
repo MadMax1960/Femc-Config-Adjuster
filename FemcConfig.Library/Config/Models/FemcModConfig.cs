@@ -190,6 +190,11 @@ public partial class FemcModConfig : ObservableObject
     [Category("Battle Music - Normal")]
     [DefaultValue(false)]
     [ObservableProperty]
+    private bool p5xwiping = false;
+
+    [Category("Battle Music - Normal")]
+    [DefaultValue(false)]
+    [ObservableProperty]
     private bool massDes = false;
 
     // --- Tartarus Boss Music ---
