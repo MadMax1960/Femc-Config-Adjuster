@@ -155,6 +155,19 @@ public class NormalMusicSection : ISection
 
                 // Simpler than enums, just get the current bool value.
                 IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.RayIsEpicNormInst,
+            },
+            new ModOption(ctx)
+            {
+                InternalName = "music_p5x_wao",
+                Name = "Wiping All Out (P5X)",
+                Authors = [Author.Atlus], // blackwing ig?? idk
+
+                // When option is enabled set the bool setting to true.
+                Enable = (ctx) => ctx.FemcConfig.Settings.P5xwiping = true,
+                Disable = (ctx) => ctx.FemcConfig.Settings.P5xwiping = false,
+
+                // Simpler than enums, just get the current bool value.
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.P5xwiping,
             }
         ];
     }
