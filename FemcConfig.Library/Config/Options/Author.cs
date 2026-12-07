@@ -88,4 +88,8 @@ public record Author(string Name, string? Description = null, string? Url = null
     public static readonly Author AlmondFireflies = new("AlmondFireflies");
     public static readonly Author Apri = new("Apri", Url: "https://x.com/kundisuman");
     public static readonly Author MarinaInoue = new("Marina Inoue");
+    public static readonly Author Blackwing = new("Blackwing");
+    public static readonly Author lsartix = new("lsartix");
+    public static readonly Author oddityyasee = new("OddityYaSee");
+    public static readonly Author Lenard = new("Lenard");
 };

@@ -108,6 +108,13 @@ public class AOASection : ISection
                 Enable = (ctx) => ctx.FemcConfig.Settings.AOATrue = Models.FemcModConfig.AOAType.cielbell,
                 IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.AOATrue == Models.FemcModConfig.AOAType.cielbell,
             },
+            new ModOption(ctx)
+            {
+                InternalName = "aoa_Lenard",
+                Authors = [Author.Lenard],
+                Enable = (ctx) => ctx.FemcConfig.Settings.AOATrue = Models.FemcModConfig.AOAType.Lenard,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.AOATrue == Models.FemcModConfig.AOAType.Lenard,
+            },
         ];
     }
 }

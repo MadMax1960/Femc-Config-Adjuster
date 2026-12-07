@@ -73,6 +73,13 @@ public class LevelUpSection : ISection
                 Authors = [Author.Arizno],
                 Enable = (ctx) => ctx.FemcConfig.Settings.LevelUpTrue = Models.FemcModConfig.LevelUpType.Arizno,
                 IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.LevelUpTrue == Models.FemcModConfig.LevelUpType.Arizno,
+            },
+            new ModOption(ctx)
+            {
+                InternalName = "level_p5x",
+                Authors = [Author.Blackwing, Author.PatMandDX],
+                Enable = (ctx) => ctx.FemcConfig.Settings.LevelUpTrue = Models.FemcModConfig.LevelUpType.p5x,
+                IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.LevelUpTrue == Models.FemcModConfig.LevelUpType.p5x,
             }
         ];
     }
