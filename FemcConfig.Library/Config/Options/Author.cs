@@ -92,5 +92,5 @@ public record Author(string Name, string? Description = null, string? Url = null
     public static readonly Author lsartix = new("lsartix");
     public static readonly Author oddityyasee = new("OddityYaSee");
     public static readonly Author Lenard = new("Lenard");
-    public static readonly Author gorokiki = new("Gorokiki");
+    public static readonly Author gorikori = new("GORIKORI");
 };

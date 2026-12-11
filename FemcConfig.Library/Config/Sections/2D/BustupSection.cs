@@ -365,8 +365,8 @@ public class BustupSection : ISection
             new ModOption(ctx)
             {
                 InternalName = "bustup_oddityyasee",
-                Name = "P5X - OddityYaSee, Gorokiki",
-                Authors = [Author.Blackwing, Author.oddityyasee, Author.gorokiki],
+                Name = "P5X - OddityYaSee, GORIKORI",
+                Authors = [Author.Blackwing, Author.oddityyasee, Author.gorikori],
                 Enable = (ctx) => ctx.FemcConfig.Settings.BustupTrue = Models.FemcModConfig.BustupType.oddityyasee,
                 IsEnabledFunc = (ctx) => ctx.FemcConfig.Settings.BustupTrue == Models.FemcModConfig.BustupType.oddityyasee,
             },
